@@ -19,6 +19,7 @@ for row in data:
     exp, var = row.split(" -> ")
     parsedData.append(f"{var} = {exp}")
 
+a = 0
 while True:
     unusedData = []
     for exp in parsedData:

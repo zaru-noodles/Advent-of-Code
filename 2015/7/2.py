@@ -15,13 +15,14 @@ parsedData = []
 for row in data:
     if row.endswith("-> b"):
         continue
-    
+
     for old, new in OPERATIONS.items():
         row = row.replace(old, new)
 
     exp, var = row.split(" -> ")
     parsedData.append(f"{var} = {exp}")
 
+a = 0
 b = 3176
 while True:
     unusedData = [] 
